@@ -8,6 +8,7 @@
 
 [Portfólio](https://kiwizitos.vercel.app)
 
+![Tipo](https://img.shields.io/badge/projeto-de%20estudo-9B9B9B?style=flat-square)
 ![Plataforma](https://img.shields.io/badge/plataforma-Android-3DDC84?style=flat-square)
 ![Status](https://img.shields.io/badge/status-concluído%20(2022)-6FCF97?style=flat-square)
 
@@ -16,6 +17,9 @@
 <img src="images/Episodepage.png" width="220" alt="Página de um episódio">
 
 </div>
+
+> [!NOTE]
+> **Projeto de estudo.** Feito em 2022 durante um programa de estágio, para praticar a arquitetura de um app Android. Não é um produto em uso e não recebe atualizações.
 
 ## O que é
 

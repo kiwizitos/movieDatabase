@@ -8,6 +8,7 @@
 
 [Portfolio](https://kiwizitos.vercel.app)
 
+![Type](https://img.shields.io/badge/project-study-9B9B9B?style=flat-square)
 ![Platform](https://img.shields.io/badge/platform-Android-3DDC84?style=flat-square)
 ![Status](https://img.shields.io/badge/status-finished%20(2022)-6FCF97?style=flat-square)
 
@@ -16,6 +17,9 @@
 <img src="images/Episodepage.png" width="220" alt="Episode page">
 
 </div>
+
+> [!NOTE]
+> **Study project.** Built in 2022 during an internship program to practice Android app architecture. It's not a product in use and is no longer updated.
 
 ## What it is
 
