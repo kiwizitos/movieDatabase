@@ -1,40 +1,65 @@
-# MOVIE DATABASE
-Creating a Movie Database application using Kotlin and some other features. It contains a list with more than of 65000 shows, each one with it episodes and seasons.
+<div align="center">
 
-Also contains a search bar, for a more deeper navigation into the shows.
+# Movie Database
 
-# ABOUT PROJECT
-The application was made as part of an internship program.
+**Um catálogo de séries de TV no bolso: mais de 65 mil títulos, com temporadas e episódios.**
 
-This project uses:
-* Clean Arch
-* MVVM
-* Retrofit
-* Jetpack Navigation
-* Binding
-* ViewModel
-* Flow
+🇧🇷 Português · [🇺🇸 English](README.en.md)
 
-# SCREENSHOTS
-<img src='images/Home.png' width="220px">
-<img src='images/Showpage.png' width="220px">
-<img src='images/Episodepage.png' width="220px">
+[Portfólio](https://kiwizitos.vercel.app)
 
-# API & REFERENCES
-The API used for the project is the [TVMaze](https://www.tvmaze.com/api). The following params are used for requisitions on API.
+![Plataforma](https://img.shields.io/badge/plataforma-Android-3DDC84?style=flat-square)
+![Status](https://img.shields.io/badge/status-concluído%20(2022)-6FCF97?style=flat-square)
 
-*base url: [api.tvmaze.com](https://api.tvmaze.com)*
->  /search/shows?q=:query  
-Is used for search method and request.
+<img src="images/Home.png" width="220" alt="Tela inicial com a lista de séries">
+<img src="images/Showpage.png" width="220" alt="Página de uma série com temporadas">
+<img src="images/Episodepage.png" width="220" alt="Página de um episódio">
 
->  /shows?page=:num  
-Get the first 249 shows on page 0, requested in home page for default.
+</div>
 
->  /shows/:id  
-Get all show content by id.
+## O que é
 
->  /shows/:id/seasons  
-Get the shows seasons with their numbers and id.
+Um aplicativo Android para explorar séries de TV. Ele mostra uma lista com mais de 65 mil séries, e você pode abrir qualquer uma para ver as temporadas, a lista de episódios e os detalhes de cada episódio. Os dados vêm do [TVMaze](https://www.tvmaze.com/api), uma base pública e gratuita de informações sobre TV.
 
->  /seasons/:id/episodes  
-Uses the show season id to get episodes on show details page
+O projeto foi feito durante um programa de estágio, em 2022, para praticar a organização de um app Android profissional.
+
+## O que dá pra fazer
+
+- **Navegar** pela lista de séries na tela inicial.
+- **Buscar** uma série pelo nome.
+- **Abrir uma série** e ver as temporadas e os episódios.
+- **Abrir um episódio** e ler o resumo.
+
+## Status
+
+Concluído. É um projeto de estudo de 2022 e não recebe mais atualizações.
+
+## Como foi feito
+
+O app é nativo, em **Kotlin**, com telas montadas em XML (o padrão antes do Jetpack Compose). O código é dividido por funcionalidade (`home`, `detail`, `episodeDetail`), e cada uma separa dados, regras e telas.
+
+| Parte | Tecnologia |
+| --- | --- |
+| Linguagem | Kotlin |
+| Organização do código | Clean Architecture + MVVM |
+| Telas | XML com View Binding, Jetpack Navigation (Safe Args) |
+| Comunicação com a API | Retrofit + Moshi, Coroutines e Flow |
+| Imagens | Coil |
+
+### Endpoints do TVMaze usados
+
+| Endpoint | Para quê |
+| --- | --- |
+| `/shows?page=:num` | Lista da tela inicial (249 séries por página) |
+| `/search/shows?q=:query` | Busca |
+| `/shows/:id` | Dados de uma série |
+| `/shows/:id/seasons` | Temporadas |
+| `/seasons/:id/episodes` | Episódios de uma temporada |
+
+## Rodar no seu computador
+
+Abra o projeto no Android Studio e rode num emulador ou aparelho com Android 6.0 ou mais recente. Não precisa de chave de API.
+
+---
+
+<sub>Feito por **Matheus Pinheiro** ([@kiwizitos](https://github.com/kiwizitos)) · [Portfólio](https://kiwizitos.vercel.app) · [LinkedIn](https://linkedin.com/in/kiwizitos)</sub>
