@@ -64,6 +64,10 @@ O app é nativo, em **Kotlin**, com telas montadas em XML (o padrão antes do Je
 
 Abra o projeto no Android Studio e rode num emulador ou aparelho com Android 6.0 ou mais recente. Não precisa de chave de API.
 
+## Licença
+
+Código sob a [licença MIT](LICENSE): pode ser estudado, copiado e reaproveitado, desde que o aviso de autoria seja mantido.
+
 ---
 
 <sub>Feito por **Matheus Pinheiro** ([@kiwizitos](https://github.com/kiwizitos)) · [Portfólio](https://kiwizitos.vercel.app) · [LinkedIn](https://linkedin.com/in/kiwizitos)</sub>

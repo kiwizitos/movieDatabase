@@ -64,6 +64,10 @@ It's a native **Kotlin** app with XML layouts (the standard before Jetpack Compo
 
 Open the project in Android Studio and run it on an emulator or device with Android 6.0 or later. No API key needed.
 
+## License
+
+Code under the [MIT License](LICENSE): it can be studied, copied and reused as long as the copyright notice is kept.
+
 ---
 
 <sub>Made by **Matheus Pinheiro** ([@kiwizitos](https://github.com/kiwizitos)) · [Portfolio](https://kiwizitos.vercel.app) · [LinkedIn](https://linkedin.com/in/kiwizitos)</sub>
